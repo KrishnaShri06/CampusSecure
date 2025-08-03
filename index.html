@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Secure - Lost and Found Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets/Campus_logo.jpeg">
+    </div>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <ul class="menu" id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#lost-items">Lost Items</a></li>
+      <li><a href="#report-lost">Report Lost</a></li>
+      <li><a href="#report-found">Report Found</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <header class="hero" id="home">
+    <h1>Lost something? Found something?</h1>
+    <p>We've got your back.</p>
+    <div class="hero-buttons">
+      <a href="#report-lost" class="btn ripple">Report Lost</a>
+      <a href="#report-found" class="btn ripple">Report Found</a>
+    </div>
+  </header>
+
+  <div class="marquee"> Found a keychain? Post it here! | Lost your ID card? Check the list below!</div>
+
+  <section class="grid-section" id="lost-items">
+    <h2 class="scroll-animate">Lost Items</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="assets/bottle.jpeg" alt="Silver water bottle">
+        <p>Silver water bottle - Found near Library</p>
+      </div>
+      <div class="card">
+        <img src="assets/Student-ID-Card-Front-1024x658.png.crdownload" alt="Student ID">
+        <p>Student ID - Found in Cafeteria</p>
+      </div>
+      <div class="card">
+        <img src="assets/iphone.jpeg" alt="Phone">
+        <p>Phone - Found in Parking Lot</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="report-lost" class="form-section">
+    <h2>Report Lost Item</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Email" required />
+      <input type="text" placeholder="Item Lost" required />
+      <input type="text" placeholder="Last Seen Location" required />
+      <textarea placeholder="Description" required></textarea>
+      <button type="submit" class="btn ripple">Submit</button>
+    </form>
+  </section>
+
+  <section id="report-found" class="form-section">
+    <h2>Report Found Item</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Email" required />
+      <input type="text" placeholder="Item Found" required />
+      <input type="text" placeholder="Found Location" required />
+      <textarea placeholder="Description" required></textarea>
+      <button type="submit" class="btn ripple">Submit</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: krishnashrivastav162@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>Created by Krishna Shrivastav</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
